@@ -24,10 +24,7 @@
 <a href="#-roadmap">Roadmap</a>
 
 </div>
-
-
-
-## ⚡ Overview
+ ⚡ Overview
 
 **Sterling** is a personal AI assistant designed to go beyond ordinary chatbot functionality.
 
