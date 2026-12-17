@@ -1,0 +1,17 @@
+# Database
+SQLAlchemy
+pg8000
+alembic
+
+# Environment
+python-dotenv
+
+# AI Providers and HTTP
+google-genai
+httpx
+
+# Validation
+jsonschema
+
+# Testing
+pytest
