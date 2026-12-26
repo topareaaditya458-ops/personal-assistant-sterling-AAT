@@ -33,3 +33,8 @@ class User(Base):
         back_populates="user",
         cascade="all, delete-orphan"
     )
+    pending_actions = relationship(
+    "PendingAction",
+    back_populates="user",
+    cascade="all, delete-orphan"
+    )

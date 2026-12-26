@@ -9,7 +9,10 @@ from backend.app.models import (
     User,
     Conversation,
     Message,
-    Memory
+    Memory,
+    ToolPermission,
+    ActionApproval,
+    PendingAction,
 )
 
 # Alembic configuration

@@ -39,3 +39,7 @@ desktop.ini
 build/
 dist/
 *.egg-info/
+
+# Private keys and certificates
+*.pem
+*.key
